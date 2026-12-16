@@ -1,0 +1,4 @@
+*.o
+sum1ton_native
+*.vcd
+*.out
